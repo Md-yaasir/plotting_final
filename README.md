@@ -138,14 +138,27 @@ plt.show()
 <img width="697" height="621" alt="image" src="https://github.com/user-attachments/assets/385e781a-f2b7-44ac-bc59-deebf64bf047" />
 
 
+
+
+
 <img width="608" height="617" alt="image" src="https://github.com/user-attachments/assets/fc179724-8eaf-4918-9a2f-63bd76cadead" />
+
+
+
+
 
 
 <img width="570" height="490" alt="image" src="https://github.com/user-attachments/assets/4763939e-08ba-4be1-8e78-a96f991cf0a7" />
 
 
 
+
+
+
 <img width="427" height="407" alt="image" src="https://github.com/user-attachments/assets/604849d2-969d-411c-9f9c-8a2e7e81de24" />
+
+
+
 
 
 
